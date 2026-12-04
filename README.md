@@ -1,8 +1,8 @@
 # JMacify
 
-Watch a cat's pixels move into a portrait of John MacArthur. Select **JMacify your photo** to try another picture. Adjust the square crop, then select **start!**. Image processing runs in your browser.
+Watch a photo of the Rutherford Administration Building transform into a portrait of John MacArthur. Choose **cat** from the preset menu to play the cat transformation, or select **JMacify your photo** to try your own picture. Adjust the square crop, then select **start!**. Image processing runs in your browser.
 
-![Cat transformed into John MacArthur](presets/cat/output.png)
+![Rutherford Administration Building](presets/Rutherford/source.png)
 
 ## Preview on your computer
 
@@ -17,7 +17,7 @@ Install Rust and Trunk, then run `trunk serve --release --open` from the reposit
 
 ## Adjust the transformation
 
-The default uses a 128 × 128 grid and a proximity importance of 2. A lower proximity lets colors move farther to match the target. A higher proximity keeps more of the source's original shapes. The fast algorithm is the default. The optimal algorithm can take much longer.
+The Rutherford preset uses a 256 × 256 grid. When you upload your own photo, the starting resolution is 128 and the proximity importance is 2. A lower proximity lets colors move farther to match the target. A higher proximity keeps more of the source's original shapes. The fast algorithm is the default. The optimal algorithm can take much longer.
 
 ## Credits
 
